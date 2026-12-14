@@ -11,11 +11,16 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "clean-webpack-plugin": "^4.0.0",
     "ts-loader": "^9.5.1",
     "typescript": "^5.4.4",
-    "webpack": "^5.91.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^5.1.4",
-    "webpack-dev-server": "^5.0.4"
+    "webpack-dev-server": "^5.2.6"
+  },
+  "pnpm": {
+    "overrides": {
+      "uuid": "^11.1.1",
+      "websocket-driver": "^0.8.0"
+    }
   }
 }
